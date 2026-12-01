@@ -116,7 +116,7 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "W3C WebML CG: especificaçêo WebMCP, 16/10/2026 (inglês)", "href": "https://webmachinelearning.github.io/webmcp/", "icone": "arquivo"},
-        {"t": "Formaçêo WebMCP do ARCKHÉ (aprofundamento; usa o nome anterior da API)", "href": "https://linnoff88-dev.github.io/ "icone": "camadas"},
+        {"t": "Formaçêo WebMCP do ARCKHÉ (aprofundamento; usa o nome anterior da API)", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-ias-v72/ "icone": "camadas"},
         {"t": "web.dev: sites amigáveis a agentes (inglês)", "href": "https://web.dev/articles/ai-agent-site-ux", "icone": "robo"}
       ]
     }

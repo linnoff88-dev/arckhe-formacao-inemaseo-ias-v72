@@ -114,8 +114,8 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Google: dados estruturados de Organization (inglês)", "href": "https://developers.google.com/search/docs/appearance/structured-data/organization", "icone": "lupa"},
-        {"t": "Curso 2 da Formaçêo: Conteúdo (entidade em detalhe)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "caneta"},
-        {"t": "AIV 2026: catálogo de conhecimento (guia)", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "icone": "arquivo"}
+        {"t": "Curso 2 da Formaçêo: Conteúdo (entidade em detalhe)", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-ias-v72/arckhe-/", "icone": "caneta"},
+        {"t": "AIV 2026: catálogo de conhecimento (guia)", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-ias-v72/arckhe-/guia/", "icone": "arquivo"}
       ]
     }
   ]
