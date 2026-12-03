@@ -53,7 +53,7 @@
     {
       "tipo": "codigo",
       "titulo": "Rodar e ler a nota",
-      "sub": "O agente-ready só lê páginas públicas, sem API (ensino detalhado no curso 7). O WebMCP Readiness (webmcp.ARCKHÉ.pro) abre a página num navegador descartável e aprofunda só a URL informada.",
+      "sub": "O agente-ready só lê páginas públicas, sem API (ensino detalhado no curso 7). O WebMCP Readiness (webmcp.ARCKHÉ AI) abre a página num navegador descartável e aprofunda só a URL informada.",
       "blocos": [
         {"rot": "agente-ready (ARCKHÉseo-sistemas, MIT)", "icone": "terminal",
          "conteudo": "git clone https://github.com/linnoff88-dev/ARCKHÉseo-sistemas && cd ARCKHÉseo-sistemas/ferramentas/agente-ready\npython3 agente-ready.py https://seusite.com --saida saida/seusite\n# saída: relatorio.html, agente-ready.json e criterios.csv\n# os pesos ficam em pesos.json: discorde, mude e rode de novo"},
@@ -63,7 +63,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Notas reais (19/10/2026)", "html": "<p>agente-ready 1.0.0 nos sites do ARCKHÉ, home + 4 páginas:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ.pro               72    0         71        100         29\neventos.ARCKHÉ.pro            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"},
+          {"rot": "Notas reais (19/10/2026)", "html": "<p>agente-ready 1.0.0 nos sites do ARCKHÉ, home + 4 páginas:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ AI               72    0         71        100         29\neventos.ARCKHÉ AI            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"},
           {"rot": "Como ler", "html": "<ul><li><b>ARCKHÉ AI</b>: perde só pelo link de Sobre/Contato na home e por autoria e data parciais.</li><li><b>news</b> e <b>eventos</b>: entidade zerada (sem Organization/Person com @id na home); é a correçêo de maior peso.</li><li><b>guia REA</b>: sem sitemap, sem lastmod e sem canônico; a descoberta cai para 17.</li><li>Acesso dos robôs: 100 nos quatro.</li></ul>"},
           {"rot": "O que a nota nêo diz", "html": "<p>Nenhuma dessas notas diz se o site é citado. O ARCKHÉ AI com 93 e a mediçêo de julho com 0 de 52 citações neutras convivem: prontidêo é condiçêo, citaçêo é resultado.</p>"}
         ]
@@ -114,7 +114,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "WebMCP Readiness (scanner do ARCKHÉ)", "href": "https://webmcp.ARCKHÉ.pro/", "icone": "lupa"},
+        {"t": "WebMCP Readiness (scanner do ARCKHÉ)", "href": "https://webmcp.ARCKHÉ AI/", "icone": "lupa"},
         {"t": "ARCKHÉseo-sistemas: agente-ready e pesos.json (MIT)", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-sistemas", "icone": "git"},
         {"t": "Google: criar conteúdo útil (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content", "icone": "caneta"}
       ]

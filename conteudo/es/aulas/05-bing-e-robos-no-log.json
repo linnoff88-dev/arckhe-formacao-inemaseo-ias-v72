@@ -143,7 +143,7 @@
         "abas": [
           {
             "rot": "Salida capturada (19/10/2026)",
-            "html": "<p>botlog en el log real de desenho.ARCKHÉ.pro (05 a 19/10/2026), ya filtrado solo con robots de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"
+            "html": "<p>botlog en el log real de desenho.ARCKHÉ AI (05 a 19/10/2026), ya filtrado solo con robots de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"
           },
           {
             "rot": "Muestra armada",

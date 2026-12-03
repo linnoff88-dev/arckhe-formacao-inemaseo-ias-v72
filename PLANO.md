@@ -43,7 +43,7 @@ Somas: direto 2+2+2+2 = 8; desvio 1+1+2+2+2 = 8 (nêo passa). Máximo = 8.
 - Capa sem texto (como o piloto), foto da dona de padaria lendo o celular; 10/10 imagens pelo Codex na 1ª tentativa, sem reserva flux.
 - Ferramentas do ARCKHÉseo-sistemas aparecem com um comando + saída + link e "detalhe no curso 7" (bing-ia na aula 2, botlog na 5, agente-ready na 6 e 7), sem tutorial de opções.
 - bing-ia: saída com selo "simulaçêo" e aviso de que o exemplo do repositório é fictício e as colunas do export sêo palpite.
-- botlog: saída real do exemplo de desenho.ARCKHÉ.pro (rodado localmente em 19/10/2026, sem rede) só dentro de `saida`; a amostra montada descrita como montada.
+- botlog: saída real do exemplo de desenho.ARCKHÉ AI (rodado localmente em 19/10/2026, sem rede) só dentro de `saida`; a amostra montada descrita como montada.
 - Notas do agente-ready de 19/10 (93/72/69/54) e o detalhe WebMCP do ARCKHÉ AI (1 registerTool, tools=(self)) só dentro de `saida` com data.
 - Baseline de julho: só 0/48, 0/4, 52, 4/4 e 54 fichas; concorrentes citados e contagens de entidades do baseline ficaram fora. Diz que a rodada usou API e que o curso faz à mêo.
 - "Quem é Nei Maldaner?" com bio antiga entra como achado qualitativo (sem número), fonte baseline-2026-07.md.

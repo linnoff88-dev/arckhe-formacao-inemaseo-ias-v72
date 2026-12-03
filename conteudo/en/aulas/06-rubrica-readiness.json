@@ -109,7 +109,7 @@
     {
       "tipo": "codigo",
       "titulo": "Run it and read the score",
-      "sub": "agente-ready only reads public pages, with no API (detailed in course 7). WebMCP Readiness (webmcp.ARCKHÉ.pro) opens the page in a disposable browser and goes deeper only on the URL you provide.",
+      "sub": "agente-ready only reads public pages, with no API (detailed in course 7). WebMCP Readiness (webmcp.ARCKHÉ AI) opens the page in a disposable browser and goes deeper only on the URL you provide.",
       "blocos": [
         {
           "rot": "agente-ready (ARCKHÉseo-sistemas, MIT)",
@@ -127,7 +127,7 @@
         "abas": [
           {
             "rot": "Real scores (10/19/2026)",
-            "html": "<p>agente-ready 1.0.0 on ARCKHÉ sites, home + 4 pages:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ.pro               72    0         71        100         29\neventos.ARCKHÉ.pro            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"
+            "html": "<p>agente-ready 1.0.0 on ARCKHÉ sites, home + 4 pages:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ AI               72    0         71        100         29\neventos.ARCKHÉ AI            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"
           },
           {
             "rot": "How to read it",
@@ -242,7 +242,7 @@
       "links": [
         {
           "t": "WebMCP Readiness (ARCKHÉ scanner)",
-          "href": "https://webmcp.ARCKHÉ.pro/",
+          "href": "https://webmcp.ARCKHÉ AI/",
           "icone": "lupa"
         },
         {

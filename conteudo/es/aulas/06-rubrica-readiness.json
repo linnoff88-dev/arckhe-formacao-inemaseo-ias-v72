@@ -109,7 +109,7 @@
     {
       "tipo": "codigo",
       "titulo": "Ejecutar y leer la nota",
-      "sub": "El agente-ready solo lee páginas públicas, sin API (se enseña en detalle en el curso 7). El WebMCP Readiness (webmcp.ARCKHÉ.pro) abre la página en un navegador desechable y profundiza solo en la URL indicada.",
+      "sub": "El agente-ready solo lee páginas públicas, sin API (se enseña en detalle en el curso 7). El WebMCP Readiness (webmcp.ARCKHÉ AI) abre la página en un navegador desechable y profundiza solo en la URL indicada.",
       "blocos": [
         {
           "rot": "agente-ready (ARCKHÉseo-sistemas, MIT)",
@@ -127,7 +127,7 @@
         "abas": [
           {
             "rot": "Notas reales (19/10/2026)",
-            "html": "<p>agente-ready 1.0.0 en los sitios de ARCKHÉ, home + 4 páginas:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ.pro               72    0         71        100         29\neventos.ARCKHÉ.pro            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"
+            "html": "<p>agente-ready 1.0.0 en los sitios de ARCKHÉ, home + 4 páginas:</p><pre>site                         nota  entidade  conteudo  descoberta  webmcp\nARCKHÉ AI                   93    86        81        100         100\nnews.ARCKHÉ AI               72    0         71        100         29\neventos.ARCKHÉ AI            69    0         62        100         29\nguia REA (github.io)         54    0         62        17          29</pre>"
           },
           {
             "rot": "Cómo leerlo",
@@ -242,7 +242,7 @@
       "links": [
         {
           "t": "WebMCP Readiness (scanner de ARCKHÉ)",
-          "href": "https://webmcp.ARCKHÉ.pro/",
+          "href": "https://webmcp.ARCKHÉ AI/",
           "icone": "lupa"
         },
         {

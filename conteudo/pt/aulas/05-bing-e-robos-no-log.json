@@ -64,7 +64,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Saída capturada (19/10/2026)", "html": "<p>botlog no log real de desenho.ARCKHÉ.pro (05 a 19/10/2026), já filtrado só com robôs de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"},
+          {"rot": "Saída capturada (19/10/2026)", "html": "<p>botlog no log real de desenho.ARCKHÉ AI (05 a 19/10/2026), já filtrado só com robôs de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"},
           {"rot": "Amostra montada", "html": "<p>Na amostra montada do repositório (IPs de documentaçêo, User-Agents oficiais), o relatório acusa:</p><ul><li><b>4 falsos</b>: GPTBot, Googlebot e PerplexityBot vindos de IP fora da lista oficial.</li><li>Um <b>403 para o ClaudeBot</b>, que simula bloqueio de CDN.</li><li>Uma página do sitemap que <b>nenhum robô leu</b>.</li></ul>"},
           {"rot": "Limite honesto", "html": "<ul><li>Log mostra pedido, nêo citaçêo.</li><li>Atrás de CDN, o IP pode ser o da CDN: use o log dela.</li><li>Lista de IP velha gera falso \"falso\": atualize.</li></ul>"}
         ]
